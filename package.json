@@ -1,0 +1,38 @@
+{
+	"name": "companion-module-videopathe-qcamera",
+	"version": "1.0.0",
+	"description": "Control the QCamera Android production camera and monitor its camera state",
+	"main": "src/main.js",
+	"type": "module",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/bitfocus/companion-module-videopathe-qcamera.git"
+	},
+	"bugs": {
+		"url": "https://github.com/bitfocus/companion-module-videopathe-qcamera/issues"
+	},
+	"engines": {
+		"node": "^22.20",
+		"yarn": "^4"
+	},
+	"scripts": {
+		"format": "prettier -w .",
+		"check": "node --check src/main.js && node --check src/actions.js && node --check src/readouts.js",
+		"lint": "eslint .",
+		"test": "node --disable-warning=ExperimentalWarning --experimental-test-module-mocks --test test/*.test.mjs",
+		"package": "run check && companion-module-build"
+	},
+	"dependencies": {
+		"@companion-module/base": "~1.14.1"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^2.8.0",
+		"@eslint/js": "^9.39.2",
+		"eslint": "^9.39.2",
+		"globals": "^16.5.0",
+		"prettier": "^3.7.4"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.12.0"
+}
